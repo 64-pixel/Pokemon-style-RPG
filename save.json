@@ -1,0 +1,89 @@
+{
+    "unlocked_level": 6,
+    "completed_levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+    ],
+    "best_endless": 27,
+    "music_volume": 0.2,
+    "total_kills": 161,
+    "endless_kills_total": 105,
+    "total_losses": 7,
+    "total_wins": 15,
+    "monster_deaths": 85,
+    "battles_played": 71,
+    "monster_kills": {
+        "Plumette": 0,
+        "Ivieron": 0,
+        "Sparchu": 11,
+        "Finsta": 0,
+        "Cindrill": 0,
+        "Larvea": 0,
+        "Jacana": 32,
+        "Pouch": 18,
+        "Gulfin": 0,
+        "Pluma": 19,
+        "Cleaf": 10,
+        "Charmadillo": 2,
+        "Finiette": 0
+    },
+    "unlocked_monsters": [
+        "Jacana",
+        "Larvea",
+        "Pouch",
+        "Sparchu",
+        "Plumette",
+        "Finsta",
+        "Draem",
+        "Atrox",
+        "Friolera",
+        "Ivieron",
+        "Cindrill",
+        "Gulfin",
+        "Pluma",
+        "Cleaf",
+        "Charmadillo",
+        "Finiette"
+    ],
+    "player_monsters": [
+        "Pluma",
+        "Charmadillo",
+        "Finiette",
+        "Cleaf",
+        "Jacana",
+        "Pouch",
+        "Atrox",
+        "Draem"
+    ],
+    "team": [
+        "Pluma",
+        "Charmadillo",
+        "Finiette",
+        "Cleaf",
+        "Sparchu",
+        "Draem"
+    ],
+    "easy_unlocked_level": 6,
+    "easy_completed_levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+    ],
+    "hard_unlocked_level": 9,
+    "hard_completed_levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+    ],
+    "difficulty": "easy"
+}
